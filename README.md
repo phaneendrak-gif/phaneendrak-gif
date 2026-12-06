@@ -33,11 +33,4 @@
 - Real-Time Fraud Detection System
 - Order Matching Engine – Mini Stock Exchange
 
-- <p align="center">
-  <img src="YOUR_IMAGE_URL"
-       width="180"
-       height="180"
-       style="border-radius:50%;">
-</p>
-
 
